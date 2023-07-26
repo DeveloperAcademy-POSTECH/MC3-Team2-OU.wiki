@@ -1,6 +1,6 @@
 Welcome to the MC3-Team2-OU wiki!
 
-<p>Commit 메시지</p>
+### **Git Commit 메시지**
 <pre><code class="language-bash">gitmoji(한 칸 띄우고)type(한 칸 띄우고):(한 칸 띄우고)요약
 
 ✨ feat : 로그인
